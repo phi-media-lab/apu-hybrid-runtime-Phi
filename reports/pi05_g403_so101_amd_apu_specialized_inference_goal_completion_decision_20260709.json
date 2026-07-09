@@ -1,0 +1,194 @@
+{
+  "checks": {
+    "g401_deploy_default_profile_accepted": true,
+    "g402_all_criteria_pass": true,
+    "g402_did_not_preclaim_completion": true,
+    "g402_has_nine_criteria": true,
+    "g402_overall_pass": true,
+    "g402_report_present": true,
+    "g402_selected_g403": true,
+    "g402_success_criteria_audit_passed": true,
+    "goal_doc_success_criteria_count_is_nine": true,
+    "goal_docs_aligned_to_g403": true,
+    "no_overclaim_or_route_change": true,
+    "overall_pass": true,
+    "warm_loop_py_compile_ok": true
+  },
+  "completion_basis": {
+    "accepted_deploy_profile": {
+      "action_runtime_candidate": "four_layer_slab_dispatcher_native_op_plus_prefix_compile",
+      "command_shape": "bare --measurement-mode deploy plus loop/output arguments",
+      "policy": "off",
+      "prewarm_requests": 1,
+      "resolved_mode": "deploy_mode_default_profile",
+      "route": "hybrid_npu"
+    },
+    "current_deploy_timing": {
+      "action_p50_s": {
+        "count": 2,
+        "max": 0.877481794974301,
+        "mean": 0.8731128579820506,
+        "min": 0.8687439209898002,
+        "p50": 0.8731128579820506
+      },
+      "action_target_s": 0.8759750851380522,
+      "all_actions_clear_target": false,
+      "all_request_walls_no_regress": true,
+      "dispatcher_p50_ms": {
+        "count": 2,
+        "max": 121.40872899908572,
+        "mean": 120.38855551509187,
+        "min": 119.36838203109801,
+        "p50": 120.38855551509187
+      },
+      "max_action_margin_to_target_s": 0.0015067098362487874,
+      "max_request_wall_margin_to_target_s": -0.003740899031981826,
+      "repeat_count": 2,
+      "request_wall_p50_s": {
+        "count": 2,
+        "max": 1.5472536099841818,
+        "mean": 1.5410366849973798,
+        "min": 1.5348197600105777,
+        "p50": 1.5410366849973798
+      },
+      "request_wall_target_s": 1.5509945090161636
+    },
+    "g402_success_criteria": [
+      {
+        "evidence_count": 2,
+        "id": 1,
+        "notes": "The accepted deploy path is the bare deploy command shape; no exact/raw/pure-GPU verification side branches are in measured latency.",
+        "requirement": "A single-path deploy-mode runtime exists and is not just the verification harness.",
+        "status": "pass"
+      },
+      {
+        "evidence_count": 3,
+        "id": 2,
+        "notes": "The NPU route itself is unchanged; the accepted action expert profile is the dispatcher native-op plus prefix-compile path.",
+        "requirement": "The deploy-mode runtime uses the hybrid GPU+NPU route and prewarmed optimized action expert.",
+        "status": "pass"
+      },
+      {
+        "evidence_count": 2,
+        "id": 3,
+        "notes": "Prewarm is not counted as measured rollout timing; measured dispatcher copy is 4,374,528 bytes and prewarm copy is 1,458,176 bytes per accepted child.",
+        "requirement": "The runtime proves prewarm completed before measured timing.",
+        "status": "pass"
+      },
+      {
+        "evidence_count": 3,
+        "id": 4,
+        "notes": "The child reports do not carry explicit wall_control_hz fields; this audit reports computed Hz from the recorded rollout counters instead.",
+        "requirement": "The runtime reports end-to-end wall-clock throughput and substage timings.",
+        "status": "pass"
+      },
+      {
+        "evidence_count": 3,
+        "id": 5,
+        "notes": "This is software-visible boundary accounting, not a physical DRAM/UMA traffic counter.",
+        "requirement": "The runtime reports boundary copy accounting sufficient to discuss UMA impact honestly.",
+        "status": "pass"
+      },
+      {
+        "evidence_count": 2,
+        "id": 6,
+        "notes": "Verify mode remains the correctness harness; it is separate from deploy-mode measured latency.",
+        "requirement": "Verify mode remains available and can reproduce action zero-drift gates.",
+        "status": "pass"
+      },
+      {
+        "evidence_count": 3,
+        "id": 7,
+        "notes": "Pure GPU remains a regression/control baseline; accepted deploy latency is single-path hybrid_npu only.",
+        "requirement": "Pure-GPU baseline remains available for apple-to-apple regression, but is not part of deploy-mode measured latency.",
+        "status": "pass"
+      },
+      {
+        "evidence_count": 3,
+        "id": 8,
+        "notes": "The accepted deploy route preserves existing hybrid_npu routing; G402 does not promote a new NPU boundary.",
+        "requirement": "NPU use is supported by DD invocation evidence and, when needed, root/XRT trace evidence.",
+        "status": "pass"
+      },
+      {
+        "evidence_count": 2,
+        "id": 9,
+        "notes": "The current claim is runtime architecture and measured inference behavior, not task success, real-robot readiness, or energy advantage.",
+        "requirement": "The project does not over-claim energy, task success, or real-robot safety.",
+        "status": "pass"
+      }
+    ],
+    "goal_doc_success_criteria_count": 9,
+    "npu_evidence": {
+      "g175_current_strongest_claim": "The local Pi0.5/SO101 stack has a validated hybrid GPU+DD/NPU route with 52.911 ms route p50 latency win, zero action drift under the controlled legacy action baseline, rootless runtime DD invocation evidence, supplemental NPU MSI-X IRQ contrast, and direct root xdna_job trace proof.",
+      "g175_energy_scoped_out": true,
+      "g175_project_goal_complete_scoped": true,
+      "g236_ort_job_runs": 1,
+      "g236_root_trace_executed": true,
+      "g238_trace_event_count": 12,
+      "g238_trace_expected_job_runs": 4,
+      "g238_trace_unique_job_runs": 4
+    },
+    "verify_zero_drift": {
+      "max_action_hybrid_vs_pure_gpu_abs": 0.0,
+      "max_action_hybrid_vs_raw_abs": 0.0,
+      "max_action_pure_gpu_vs_raw_abs": 0.0,
+      "overall_pass": true
+    }
+  },
+  "decision": {
+    "non_goal_future_work": [
+      "Real SO101 hardware deployment entrypoint and safety validation.",
+      "Energy or whole-system power advantage measurement.",
+      "New NPU routing beyond the already-proved hybrid SigLIP suffix path.",
+      "Further action-expert optimization after the accepted deploy default profile."
+    ],
+    "npu_route_change_allowed_now": false,
+    "production_route_change_allowed_now": false,
+    "project_goal_complete": true,
+    "remaining_required_work": [],
+    "selected_next_step": "no_required_runtime_goal_step_remaining",
+    "thread_goal_can_be_marked_complete": true,
+    "why": "G403 closes the scoped AMD APU-specialized Pi0.5/SO101 runtime goal: G402 proves all nine success criteria, G401 accepts the deploy default profile, goal docs are aligned, and the claim remains limited to runtime architecture/inference behavior without energy, task-success, or real-robot overclaim."
+  },
+  "generated_at_utc": "2026-07-08T23:35:04.712255+00:00",
+  "host": "amd",
+  "label": "pi05_g403_so101_amd_apu_specialized_inference_goal_completion_decision",
+  "py_compile": {
+    "error": null,
+    "ok": true,
+    "path": "/home/amd/roofline/scripts/so101_pi05_warm_multichunk_action_loop.py"
+  },
+  "source_reports": {
+    "action_goal_doc": {
+      "bytes": 333995,
+      "exists": true,
+      "path": "/home/amd/roofline/reports/pi05_action_expert_optimization_goal_20260706.md"
+    },
+    "g175": {
+      "bytes": 8688,
+      "exists": true,
+      "path": "/home/amd/roofline/reports/pi05_g175_so101_npu_leverage_goal_complete_energy_scoped_20260706.json"
+    },
+    "g401": {
+      "bytes": 7210,
+      "exists": true,
+      "path": "/home/amd/roofline/reports/pi05_g401_so101_action_prefix_lm_four_layer_slab_dispatcher_native_op_prefix_compile_deploy_default_profile_variance_aware_finalization_decision_20260709.json"
+    },
+    "g402": {
+      "bytes": 21578,
+      "exists": true,
+      "path": "/home/amd/roofline/reports/pi05_g402_so101_amd_apu_specialized_inference_runtime_success_criteria_audit_20260709.json"
+    },
+    "goal_doc": {
+      "bytes": 484878,
+      "exists": true,
+      "path": "/home/amd/roofline/reports/pi05_so101_amd_apu_specialized_inference_goal_20260706.md"
+    },
+    "warm_loop": {
+      "bytes": 126851,
+      "exists": true,
+      "path": "/home/amd/roofline/scripts/so101_pi05_warm_multichunk_action_loop.py"
+    }
+  }
+}

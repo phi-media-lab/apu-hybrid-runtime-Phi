@@ -1,0 +1,196 @@
+{
+  "baseline": {
+    "action_mean_s": 0.88203943001281,
+    "actions_enqueued": 12,
+    "actions_per_s": 1.6182538093147736,
+    "chunk_total_mean_s": 1.8425407647446264,
+    "chunk_total_p50_s": 1.515893589501502,
+    "chunk_total_values_s": [
+      2.84689372201683,
+      1.5303440369898453,
+      1.4914821579586715,
+      1.5014431420131586
+    ],
+    "control_steps": 12,
+    "control_steps_per_s": 1.6182538093147736,
+    "copy_accounting": {
+      "copy_count": 452,
+      "entry_count": 452,
+      "mib_per_model_request": 1113.6300048828125,
+      "total_mib": 4454.52001953125
+    },
+    "device": "AMD Radeon Graphics",
+    "dispatcher": {
+      "measured_mean_ms": 123.63487275433727,
+      "measured_slab_calls": 4,
+      "prewarm_mean_ms": 304.3077740003355
+    },
+    "executed_route": "hybrid_npu",
+    "generated_at_utc": "2026-07-09T01:31:29.619228+00:00",
+    "host": "amd",
+    "measurement_mode": "deploy",
+    "model_request_count": 4,
+    "model_requests_per_s": 0.5394179364382579,
+    "mujoco_version": "3.7.0",
+    "n_action_steps_enqueued_per_request": 3,
+    "nominal_fixed_control_hz": 29.41176470588235,
+    "overall_pass": true,
+    "power": {
+      "max_w": 47.096,
+      "mean_w": 46.30758333333333,
+      "min_w": 45.079,
+      "p50_w": 46.079,
+      "p95_w": 47.0652,
+      "power_source": "rocm-smi --showpower --json",
+      "valid_samples": 12
+    },
+    "queue_len_final": 0,
+    "request_wall_mean_s": 1.8505026240018196,
+    "rollout_elapsed_s": 7.415400434052572,
+    "route_mean_s": 0.8623443575052079,
+    "route_values_s": [
+      1.7508236120338552,
+      0.5780551829957403,
+      0.5594201619969681,
+      0.5610784729942679
+    ],
+    "route_warmup": {
+      "action_mean_s": null,
+      "chunk_total_mean_s": null,
+      "completed": 0,
+      "excluded_from_rollout_timing": false,
+      "request_wall_mean_s": null,
+      "requested": 0,
+      "route_mean_s": null,
+      "wall_s": null
+    },
+    "route_warmup_completed_if_requested": null,
+    "route_warmup_excluded_from_rollout_timing": null,
+    "route_warmup_recorded": null,
+    "side_branches_any": {
+      "exact_action_executed": false,
+      "exact_reference_executed": false,
+      "projected_token_capture_executed": false,
+      "pure_gpu_action_executed": false,
+      "pure_gpu_route_executed": false,
+      "raw_action_executed": false
+    },
+    "starvation_count": 0,
+    "torch_version": "2.9.1+rocm7.2.1.gitff65f5bc",
+    "torch_version_hip": "7.2.53211-e1a6bc5663",
+    "wall_vs_nominal_ratio": 0.05502062951670231
+  },
+  "comparison": {
+    "action_mean_s": {
+      "baseline": 0.88203943001281,
+      "delta": -0.023748507781419903,
+      "target": 0.8582909222313901
+    },
+    "actions_per_s": {
+      "baseline": 1.6182538093147736,
+      "delta": 0.37045385745127435,
+      "target": 1.988707666766048
+    },
+    "chunk_total_mean_s": {
+      "baseline": 1.8425407647446264,
+      "delta": -0.3404557622416178,
+      "target": 1.5020850025030086
+    },
+    "model_requests_per_s": {
+      "baseline": 0.5394179364382579,
+      "delta": 0.12348461915042475,
+      "target": 0.6629025555886826
+    },
+    "rollout_elapsed_s": {
+      "baseline": 7.415400434052572,
+      "delta": -1.3813310730620287,
+      "target": 6.034069360990543
+    },
+    "route_mean_s": {
+      "baseline": 0.8623443575052079,
+      "delta": -0.2953179742471548,
+      "target": 0.5670263832580531
+    }
+  },
+  "target": {
+    "action_mean_s": 0.8582909222313901,
+    "actions_enqueued": 12,
+    "actions_per_s": 1.988707666766048,
+    "chunk_total_mean_s": 1.5020850025030086,
+    "chunk_total_p50_s": 1.5037832829984836,
+    "chunk_total_values_s": [
+      1.5190832570078783,
+      1.4816901870071888,
+      1.5013191809994169,
+      1.5062473849975504
+    ],
+    "control_steps": 12,
+    "control_steps_per_s": 1.988707666766048,
+    "copy_accounting": {
+      "copy_count": 452,
+      "entry_count": 452,
+      "mib_per_model_request": 1113.6300048828125,
+      "total_mib": 4454.52001953125
+    },
+    "device": "AMD Radeon Graphics",
+    "dispatcher": {
+      "measured_mean_ms": 120.07198475475889,
+      "measured_slab_calls": 4,
+      "prewarm_mean_ms": 302.0376830245368
+    },
+    "executed_route": "hybrid_npu",
+    "generated_at_utc": "2026-07-09T01:39:28.372603+00:00",
+    "host": "amd",
+    "measurement_mode": "deploy",
+    "model_request_count": 4,
+    "model_requests_per_s": 0.6629025555886826,
+    "mujoco_version": "3.7.0",
+    "n_action_steps_enqueued_per_request": 3,
+    "nominal_fixed_control_hz": 29.41176470588235,
+    "overall_pass": true,
+    "power": {
+      "max_w": 46.045,
+      "mean_w": 45.407272727272726,
+      "min_w": 45.024,
+      "p50_w": 45.093,
+      "p95_w": 46.028000000000006,
+      "power_source": "rocm-smi --showpower --json",
+      "valid_samples": 11
+    },
+    "queue_len_final": 0,
+    "request_wall_mean_s": 1.5050616359803826,
+    "rollout_elapsed_s": 6.034069360990543,
+    "route_mean_s": 0.5670263832580531,
+    "route_values_s": [
+      0.5816529800067656,
+      0.5529992970405146,
+      0.5617606099694967,
+      0.5716926460154355
+    ],
+    "route_warmup": {
+      "action_mean_s": 0.9322565930197015,
+      "chunk_total_mean_s": 2.892010364041198,
+      "completed": 1,
+      "excluded_from_rollout_timing": true,
+      "request_wall_mean_s": 2.9156334329745732,
+      "requested": 1,
+      "route_mean_s": 1.815808197017759,
+      "wall_s": 2.9156360880006105
+    },
+    "route_warmup_completed_if_requested": true,
+    "route_warmup_excluded_from_rollout_timing": true,
+    "route_warmup_recorded": true,
+    "side_branches_any": {
+      "exact_action_executed": false,
+      "exact_reference_executed": false,
+      "projected_token_capture_executed": false,
+      "pure_gpu_action_executed": false,
+      "pure_gpu_route_executed": false,
+      "raw_action_executed": false
+    },
+    "starvation_count": 0,
+    "torch_version": "2.9.1+rocm7.2.1.gitff65f5bc",
+    "torch_version_hip": "7.2.53211-e1a6bc5663",
+    "wall_vs_nominal_ratio": 0.06761606067004564
+  }
+}

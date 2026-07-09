@@ -1,0 +1,208 @@
+{
+  "baseline": {
+    "action_mean_s": 0.8582909222313901,
+    "actions_enqueued": 12,
+    "actions_per_s": 1.988707666766048,
+    "chunk_total_mean_s": 1.5020850025030086,
+    "chunk_total_p50_s": 1.5037832829984836,
+    "chunk_total_values_s": [
+      1.5190832570078783,
+      1.4816901870071888,
+      1.5013191809994169,
+      1.5062473849975504
+    ],
+    "control_steps": 12,
+    "control_steps_per_s": 1.988707666766048,
+    "copy_accounting": {
+      "copy_count": 452,
+      "entry_count": 452,
+      "mib_per_model_request": 1113.6300048828125,
+      "total_mib": 4454.52001953125
+    },
+    "device": "AMD Radeon Graphics",
+    "dispatcher": {
+      "measured_mean_ms": 120.07198475475889,
+      "measured_slab_calls": 4,
+      "prewarm_mean_ms": 302.0376830245368
+    },
+    "executed_route": "hybrid_npu",
+    "generated_at_utc": "2026-07-09T01:39:28.372603+00:00",
+    "host": "amd",
+    "measurement_mode": "deploy",
+    "model_request_count": 4,
+    "model_requests_per_s": 0.6629025555886826,
+    "mujoco_version": "3.7.0",
+    "n_action_steps_enqueued_per_request": 3,
+    "nominal_fixed_control_hz": 29.41176470588235,
+    "overall_pass": true,
+    "power": {
+      "max_w": 46.045,
+      "mean_w": 45.407272727272726,
+      "min_w": 45.024,
+      "p50_w": 45.093,
+      "p95_w": 46.028000000000006,
+      "power_source": "rocm-smi --showpower --json",
+      "valid_samples": 11
+    },
+    "queue_len_final": 0,
+    "request_wall_mean_s": 1.5050616359803826,
+    "rollout_elapsed_s": 6.034069360990543,
+    "route_mean_s": 0.5670263832580531,
+    "route_values_s": [
+      0.5816529800067656,
+      0.5529992970405146,
+      0.5617606099694967,
+      0.5716926460154355
+    ],
+    "route_warmup": {
+      "action_mean_s": 0.9322565930197015,
+      "chunk_total_mean_s": 2.892010364041198,
+      "completed": 1,
+      "excluded_from_rollout_timing": true,
+      "request_wall_mean_s": 2.9156334329745732,
+      "requested": 1,
+      "route_mean_s": 1.815808197017759,
+      "wall_s": 2.9156360880006105
+    },
+    "route_warmup_completed_if_requested": true,
+    "route_warmup_excluded_from_rollout_timing": true,
+    "route_warmup_recorded": true,
+    "side_branches_any": {
+      "exact_action_executed": false,
+      "exact_reference_executed": false,
+      "projected_token_capture_executed": false,
+      "pure_gpu_action_executed": false,
+      "pure_gpu_route_executed": false,
+      "raw_action_executed": false
+    },
+    "starvation_count": 0,
+    "torch_version": "2.9.1+rocm7.2.1.gitff65f5bc",
+    "torch_version_hip": "7.2.53211-e1a6bc5663",
+    "wall_vs_nominal_ratio": 0.06761606067004564
+  },
+  "comparison": {
+    "action_mean_s": {
+      "baseline": 0.8582909222313901,
+      "delta": 0.0006232475774595736,
+      "target": 0.8589141698088497
+    },
+    "actions_per_s": {
+      "baseline": 1.988707666766048,
+      "delta": -0.009550526723277386,
+      "target": 1.9791571400427705
+    },
+    "chunk_total_mean_s": {
+      "baseline": 1.5020850025030086,
+      "delta": 0.007035368899232619,
+      "target": 1.5091203714022412
+    },
+    "model_requests_per_s": {
+      "baseline": 0.6629025555886826,
+      "delta": -0.0031835089077590917,
+      "target": 0.6597190466809235
+    },
+    "rollout_elapsed_s": {
+      "baseline": 6.034069360990543,
+      "delta": 9.123898338002618,
+      "target": 15.157967698993161
+    },
+    "route_mean_s": {
+      "baseline": 0.5670263832580531,
+      "delta": 0.005749130333424501,
+      "target": 0.5727755135914776
+    }
+  },
+  "target": {
+    "action_mean_s": 0.8589141698088497,
+    "actions_enqueued": 30,
+    "actions_per_s": 1.9791571400427705,
+    "chunk_total_mean_s": 1.5091203714022412,
+    "chunk_total_p50_s": 1.5011044765124097,
+    "chunk_total_values_s": [
+      1.5216977460077032,
+      1.4954835759708658,
+      1.4919741220073774,
+      1.497466886008624,
+      1.4964297830010764,
+      1.502524558978621,
+      1.4996843940461986,
+      1.5238944810116664,
+      1.5292205180157907,
+      1.5328276489744894
+    ],
+    "control_steps": 30,
+    "control_steps_per_s": 1.9791571400427705,
+    "copy_accounting": {
+      "copy_count": 1130,
+      "entry_count": 1130,
+      "mib_per_model_request": 1113.6300048828125,
+      "total_mib": 11136.300048828125
+    },
+    "device": "AMD Radeon Graphics",
+    "dispatcher": {
+      "measured_mean_ms": 119.54808619921096,
+      "measured_slab_calls": 10,
+      "prewarm_mean_ms": 299.86142402049154
+    },
+    "executed_route": "hybrid_npu",
+    "generated_at_utc": "2026-07-09T01:54:30.731936+00:00",
+    "host": "amd",
+    "measurement_mode": "deploy",
+    "model_request_count": 10,
+    "model_requests_per_s": 0.6597190466809235,
+    "mujoco_version": "3.7.0",
+    "n_action_steps_enqueued_per_request": 3,
+    "nominal_fixed_control_hz": 29.41176470588235,
+    "overall_pass": true,
+    "power": {
+      "max_w": 46.034,
+      "mean_w": 43.5398076923077,
+      "min_w": 37.029,
+      "p50_w": 45.042500000000004,
+      "p95_w": 46.016,
+      "power_source": "rocm-smi --showpower --json",
+      "valid_samples": 26
+    },
+    "queue_len_final": 0,
+    "request_wall_mean_s": 1.5122049977886491,
+    "rollout_elapsed_s": 15.157967698993161,
+    "route_mean_s": 0.5727755135914776,
+    "route_values_s": [
+      0.5804414000012912,
+      0.558509720955044,
+      0.5579148519900627,
+      0.5616958140162751,
+      0.557171432999894,
+      0.5651610369677655,
+      0.5632319879950956,
+      0.5863961550057866,
+      0.5981526449904777,
+      0.599080090993084
+    ],
+    "route_warmup": {
+      "action_mean_s": 0.9281139859813266,
+      "chunk_total_mean_s": 2.9272739799926057,
+      "completed": 1,
+      "excluded_from_rollout_timing": true,
+      "request_wall_mean_s": 2.949467515980359,
+      "requested": 1,
+      "route_mean_s": 1.8582799639552832,
+      "wall_s": 2.9494706930126995
+    },
+    "route_warmup_completed_if_requested": true,
+    "route_warmup_excluded_from_rollout_timing": true,
+    "route_warmup_recorded": true,
+    "side_branches_any": {
+      "exact_action_executed": false,
+      "exact_reference_executed": false,
+      "projected_token_capture_executed": false,
+      "pure_gpu_action_executed": false,
+      "pure_gpu_route_executed": false,
+      "raw_action_executed": false
+    },
+    "starvation_count": 0,
+    "torch_version": "2.9.1+rocm7.2.1.gitff65f5bc",
+    "torch_version_hip": "7.2.53211-e1a6bc5663",
+    "wall_vs_nominal_ratio": 0.0672913427614542
+  }
+}

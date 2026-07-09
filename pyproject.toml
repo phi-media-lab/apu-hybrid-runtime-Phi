@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pi05-amd-runtime"
+version = "0.1.0"
+description = "AMD APU-specialized Pi0.5/SO101 inference runtime wrapper."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+pi05-amd-runtime-build = "pi05_amd_runtime.build:main"
+pi05-amd-runtime-deploy = "pi05_amd_runtime.cli:main"
+pi05-amd-runtime-audit = "pi05_amd_runtime.migration_audit:main"
+pi05-amd-runtime-summary = "pi05_amd_runtime.benchmark_summary:main"
+pi05-amd-runtime-completion-audit = "pi05_amd_runtime.completion_audit:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

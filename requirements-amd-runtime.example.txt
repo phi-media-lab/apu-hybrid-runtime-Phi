@@ -1,0 +1,9 @@
+# Install the ROCm PyTorch wheel matching the target ROCm stack separately.
+# The validated local stack used PyTorch 2.9.1+rocm7.2.1 on gfx1150.
+numpy
+transformers
+safetensors
+huggingface_hub
+mujoco
+onnxruntime
+lerobot

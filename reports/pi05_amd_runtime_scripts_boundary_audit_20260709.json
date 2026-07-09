@@ -1,0 +1,54 @@
+{
+  "checks": {
+    "expected_legacy_shims_in_manifest": true,
+    "expected_legacy_shims_present": true,
+    "no_package_history_script_dependency": true,
+    "no_required_script_artifacts": true,
+    "no_unexpected_legacy_shims": true,
+    "no_unexpected_script_artifacts": true,
+    "overall_pass": true
+  },
+  "manifest_scan": {
+    "artifact_count": 54,
+    "missing_expected_shim_artifacts": [],
+    "optional_artifact_count": 19,
+    "required_artifact_count": 35,
+    "required_script_artifacts": [],
+    "script_artifact_count": 19,
+    "unexpected_script_artifacts": []
+  },
+  "package_scan": {
+    "package_file_count": 31,
+    "scanned_file_count": 30,
+    "violation_count": 0,
+    "violations": []
+  },
+  "repo_root": "/home/amd/roofline/dist/pi05-amd-runtime-standalone",
+  "scripts": {
+    "historical_probe_script_count": 0,
+    "legacy_shim_count": 18,
+    "legacy_shims": [
+      "amd_gpu_npu_oneblock_runner.py",
+      "build_pi05_amd_runtime_artifacts.py",
+      "measure_rocm_smi_power.py",
+      "run_amd_gpu_compact_siglip_range_inprocess.py",
+      "run_amd_gpu_fp32_oneblock.py",
+      "run_amd_gpu_mixed_siglip_range.py",
+      "so101_motor_mujoco_adapter.py",
+      "so101_mujoco_env.py",
+      "so101_pi05_candidate_model_smoke.py",
+      "so101_pi05_candidate_processor_smoke.py",
+      "so101_pi05_exact_siglip_reference_export.py",
+      "so101_pi05_g214_l16_fc2_bridge_runtime.py",
+      "so101_pi05_live_hybrid_rollout_smoke.py",
+      "so101_pi05_prefix_cache_runtime.py",
+      "so101_pi05_warm_hybrid_gpu_compare.py",
+      "so101_pi05_warm_multichunk_action_loop.py",
+      "so101_pi05_warm_steady_benchmark.py",
+      "so101_siglip_warm_runtime.py"
+    ],
+    "missing_expected_shims": [],
+    "scripts_py_count": 18,
+    "unexpected_shims": []
+  }
+}

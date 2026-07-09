@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv*/
+venv/
+
+build/
+dist/
+*.so
+*.o
+*.a
+*.log
+
+.env
+.env.*
+
+# Multi-GB runtime weights are external assets.
+external/hf_small/zkxuerb_pi05_so101_pick_cube_v1_expert_only/model.safetensors
+external/hf_small/zkxuerb_pi05_so101_pick_cube_v1_expert_only/vision_encoder_g47_runner.safetensors
+
+# Local profiler/runtime noise.
+.rocprofv3/
+*.sqlite
+*.db

@@ -1,0 +1,696 @@
+{
+  "export_format": {
+    "float32_parameters": "converted to BF16 for native skeleton input artifacts",
+    "layout": "exact PyTorch contiguous row-major tensor order per parameter",
+    "logical_dtype": "torch.bfloat16",
+    "storage_dtype": "uint16 little-endian BF16 payload"
+  },
+  "generated_at_utc": "2026-07-08T00:24:32.094037+00:00",
+  "label": "pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe",
+  "layers": [
+    {
+      "bytes": 220209152,
+      "expected_bytes": 220209152,
+      "index": 0,
+      "tensor_count": 9,
+      "tensors": [
+        {
+          "bytes": 8388608,
+          "element_count": 4194304,
+          "exists": true,
+          "expected_bytes": 8388608,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.q_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer0/self_attn_q_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer0/self_attn_q_proj_weight.bf16.bin",
+          "sha256": "22e18edf05ba201ab50406bb957e4eafcaf15646062be6236112f4e58d3645bf",
+          "shape": [
+            2048,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 1048576,
+          "element_count": 524288,
+          "exists": true,
+          "expected_bytes": 1048576,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.k_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer0/self_attn_k_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer0/self_attn_k_proj_weight.bf16.bin",
+          "sha256": "16f76d30bced504c40bcba7d20b179db457fe6cc7f0e4d1c16974cb6cac7c9de",
+          "shape": [
+            256,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 1048576,
+          "element_count": 524288,
+          "exists": true,
+          "expected_bytes": 1048576,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.v_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer0/self_attn_v_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer0/self_attn_v_proj_weight.bf16.bin",
+          "sha256": "6ad7c89fcd455049f3bc2f12254f2cb2938b54f733ec0c4639d54f7edcb09aa6",
+          "shape": [
+            256,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 8388608,
+          "element_count": 4194304,
+          "exists": true,
+          "expected_bytes": 8388608,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.o_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer0/self_attn_o_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer0/self_attn_o_proj_weight.bf16.bin",
+          "sha256": "1d23e65c64b3a6c970d8e67f73c2f537a7b9419519ae0cac1e0ca4ae4999e277",
+          "shape": [
+            2048,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 67108864,
+          "element_count": 33554432,
+          "exists": true,
+          "expected_bytes": 67108864,
+          "logical_dtype": "torch.bfloat16",
+          "name": "mlp.gate_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer0/mlp_gate_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer0/mlp_gate_proj_weight.bf16.bin",
+          "sha256": "24ce78d0d6ed60d97cd362afb5fbf33615328dc073af3808ac1077d168252770",
+          "shape": [
+            16384,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 67108864,
+          "element_count": 33554432,
+          "exists": true,
+          "expected_bytes": 67108864,
+          "logical_dtype": "torch.bfloat16",
+          "name": "mlp.up_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer0/mlp_up_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer0/mlp_up_proj_weight.bf16.bin",
+          "sha256": "675e0a0cca65254dc0c0b192ff2b780fed99389bc855dd85d805eb1f23817f40",
+          "shape": [
+            16384,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 67108864,
+          "element_count": 33554432,
+          "exists": true,
+          "expected_bytes": 67108864,
+          "logical_dtype": "torch.bfloat16",
+          "name": "mlp.down_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer0/mlp_down_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer0/mlp_down_proj_weight.bf16.bin",
+          "sha256": "93ac1e11d84d8a76ebf6ef12eea0de6267a06a031b3ebd28b009445a9ff4f486",
+          "shape": [
+            2048,
+            16384
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 4096,
+          "element_count": 2048,
+          "exists": true,
+          "expected_bytes": 4096,
+          "logical_dtype": "torch.bfloat16",
+          "name": "input_layernorm.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer0/input_layernorm_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer0/input_layernorm_weight.bf16.bin",
+          "sha256": "3373f6247d6f23b95ebd647cc66b265860c7d54c7a6a405a5dd593d3ada2a35d",
+          "shape": [
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.float32",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 4096,
+          "element_count": 2048,
+          "exists": true,
+          "expected_bytes": 4096,
+          "logical_dtype": "torch.bfloat16",
+          "name": "post_attention_layernorm.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer0/post_attention_layernorm_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer0/post_attention_layernorm_weight.bf16.bin",
+          "sha256": "5e67c876cc6c7621008c6311a7ea7d34ed1515fc256d9604852b1763bb59d421",
+          "shape": [
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.float32",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        }
+      ]
+    },
+    {
+      "bytes": 220209152,
+      "expected_bytes": 220209152,
+      "index": 1,
+      "tensor_count": 9,
+      "tensors": [
+        {
+          "bytes": 8388608,
+          "element_count": 4194304,
+          "exists": true,
+          "expected_bytes": 8388608,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.q_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer1/self_attn_q_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer1/self_attn_q_proj_weight.bf16.bin",
+          "sha256": "65a713323415c295e3d410ffcd344c4cbbc16965cfd411cfaa5d3c1ceaf502e5",
+          "shape": [
+            2048,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 1048576,
+          "element_count": 524288,
+          "exists": true,
+          "expected_bytes": 1048576,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.k_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer1/self_attn_k_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer1/self_attn_k_proj_weight.bf16.bin",
+          "sha256": "a60e03cee9f944a3c8784dee71cfceb795680bfd5059d450f19479d9d8ea6fdf",
+          "shape": [
+            256,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 1048576,
+          "element_count": 524288,
+          "exists": true,
+          "expected_bytes": 1048576,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.v_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer1/self_attn_v_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer1/self_attn_v_proj_weight.bf16.bin",
+          "sha256": "6ad82b2e8b32b7ce12361fdda9416fa5059d32666b394f1e8ce3e157e2c3977d",
+          "shape": [
+            256,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 8388608,
+          "element_count": 4194304,
+          "exists": true,
+          "expected_bytes": 8388608,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.o_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer1/self_attn_o_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer1/self_attn_o_proj_weight.bf16.bin",
+          "sha256": "659ca356beaf986588f8daad39492308c73fc53d60b9839f25c53e01871b451d",
+          "shape": [
+            2048,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 67108864,
+          "element_count": 33554432,
+          "exists": true,
+          "expected_bytes": 67108864,
+          "logical_dtype": "torch.bfloat16",
+          "name": "mlp.gate_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer1/mlp_gate_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer1/mlp_gate_proj_weight.bf16.bin",
+          "sha256": "c395af456b2015962b14c216025257ba5ce559b1a096580b333658527f63f3a9",
+          "shape": [
+            16384,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 67108864,
+          "element_count": 33554432,
+          "exists": true,
+          "expected_bytes": 67108864,
+          "logical_dtype": "torch.bfloat16",
+          "name": "mlp.up_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer1/mlp_up_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer1/mlp_up_proj_weight.bf16.bin",
+          "sha256": "274d72afffe476c85fbdd48d83dc6b199142b74091a58afc29cc88a1d905a74a",
+          "shape": [
+            16384,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 67108864,
+          "element_count": 33554432,
+          "exists": true,
+          "expected_bytes": 67108864,
+          "logical_dtype": "torch.bfloat16",
+          "name": "mlp.down_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer1/mlp_down_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer1/mlp_down_proj_weight.bf16.bin",
+          "sha256": "04da2813bc9050e4176ad75fe5d83ce2d417b2546a3bccbd56b1d5df5407dc84",
+          "shape": [
+            2048,
+            16384
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 4096,
+          "element_count": 2048,
+          "exists": true,
+          "expected_bytes": 4096,
+          "logical_dtype": "torch.bfloat16",
+          "name": "input_layernorm.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer1/input_layernorm_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer1/input_layernorm_weight.bf16.bin",
+          "sha256": "32520f581077d3a821576c5074451b39c37e001957684c957c7533f68da8aecf",
+          "shape": [
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.float32",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 4096,
+          "element_count": 2048,
+          "exists": true,
+          "expected_bytes": 4096,
+          "logical_dtype": "torch.bfloat16",
+          "name": "post_attention_layernorm.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer1/post_attention_layernorm_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer1/post_attention_layernorm_weight.bf16.bin",
+          "sha256": "eaa0eef581142e388578f6f84b37b74d399fce06862a1e06a3c423a9bf1123dd",
+          "shape": [
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.float32",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        }
+      ]
+    },
+    {
+      "bytes": 220209152,
+      "expected_bytes": 220209152,
+      "index": 2,
+      "tensor_count": 9,
+      "tensors": [
+        {
+          "bytes": 8388608,
+          "element_count": 4194304,
+          "exists": true,
+          "expected_bytes": 8388608,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.q_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer2/self_attn_q_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer2/self_attn_q_proj_weight.bf16.bin",
+          "sha256": "a4d4c0cd80a377eff405dfd191974e18425fade34ee3be550b79885ba40d95cb",
+          "shape": [
+            2048,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 1048576,
+          "element_count": 524288,
+          "exists": true,
+          "expected_bytes": 1048576,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.k_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer2/self_attn_k_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer2/self_attn_k_proj_weight.bf16.bin",
+          "sha256": "21c9d176c613d7d151d5c3b864160e4b1129f413034e5cc3eabad9461b9421a3",
+          "shape": [
+            256,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 1048576,
+          "element_count": 524288,
+          "exists": true,
+          "expected_bytes": 1048576,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.v_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer2/self_attn_v_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer2/self_attn_v_proj_weight.bf16.bin",
+          "sha256": "4bf6ab0086c76ff2a2f0af20194fdd29853cdeadda8b4471de8fd4b5d050f3e9",
+          "shape": [
+            256,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 8388608,
+          "element_count": 4194304,
+          "exists": true,
+          "expected_bytes": 8388608,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.o_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer2/self_attn_o_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer2/self_attn_o_proj_weight.bf16.bin",
+          "sha256": "dc6d16b9a155d8efeaa01d6dabd9c4722360d4584e9babff2b52c25abd22becf",
+          "shape": [
+            2048,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 67108864,
+          "element_count": 33554432,
+          "exists": true,
+          "expected_bytes": 67108864,
+          "logical_dtype": "torch.bfloat16",
+          "name": "mlp.gate_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer2/mlp_gate_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer2/mlp_gate_proj_weight.bf16.bin",
+          "sha256": "874bfb05f5fbfeb6e1bfec56dcbecc2170d9677abc24ba695efa44b6429761c7",
+          "shape": [
+            16384,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 67108864,
+          "element_count": 33554432,
+          "exists": true,
+          "expected_bytes": 67108864,
+          "logical_dtype": "torch.bfloat16",
+          "name": "mlp.up_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer2/mlp_up_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer2/mlp_up_proj_weight.bf16.bin",
+          "sha256": "b5267c0ca3ae1ea63822d832a58aed36f442e64ca0402b1603c8af1ab6f1bd61",
+          "shape": [
+            16384,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 67108864,
+          "element_count": 33554432,
+          "exists": true,
+          "expected_bytes": 67108864,
+          "logical_dtype": "torch.bfloat16",
+          "name": "mlp.down_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer2/mlp_down_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer2/mlp_down_proj_weight.bf16.bin",
+          "sha256": "6890da200443a2f22decb60b62f2d8998f23c321f2d354b30079e6105d410bb0",
+          "shape": [
+            2048,
+            16384
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 4096,
+          "element_count": 2048,
+          "exists": true,
+          "expected_bytes": 4096,
+          "logical_dtype": "torch.bfloat16",
+          "name": "input_layernorm.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer2/input_layernorm_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer2/input_layernorm_weight.bf16.bin",
+          "sha256": "464aec96287f932d4a6c9dbae04e12a9e27ad084c7325187de0a9f4ccd7ddcf3",
+          "shape": [
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.float32",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 4096,
+          "element_count": 2048,
+          "exists": true,
+          "expected_bytes": 4096,
+          "logical_dtype": "torch.bfloat16",
+          "name": "post_attention_layernorm.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer2/post_attention_layernorm_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer2/post_attention_layernorm_weight.bf16.bin",
+          "sha256": "cf754f06efe0ababa7ac34cf90e30bb16bec8e7432e263002c5e7041f64f7754",
+          "shape": [
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.float32",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        }
+      ]
+    },
+    {
+      "bytes": 220209152,
+      "expected_bytes": 220209152,
+      "index": 3,
+      "tensor_count": 9,
+      "tensors": [
+        {
+          "bytes": 8388608,
+          "element_count": 4194304,
+          "exists": true,
+          "expected_bytes": 8388608,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.q_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer3/self_attn_q_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer3/self_attn_q_proj_weight.bf16.bin",
+          "sha256": "f162aa0d77973cff1fcad28f6876ea4ea3a430a3df9211ab00416707f37b8e5c",
+          "shape": [
+            2048,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 1048576,
+          "element_count": 524288,
+          "exists": true,
+          "expected_bytes": 1048576,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.k_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer3/self_attn_k_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer3/self_attn_k_proj_weight.bf16.bin",
+          "sha256": "e60c90f3159d18bc5db3a509035ab675d858eaff04321cc85fc4e023ead56c34",
+          "shape": [
+            256,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 1048576,
+          "element_count": 524288,
+          "exists": true,
+          "expected_bytes": 1048576,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.v_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer3/self_attn_v_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer3/self_attn_v_proj_weight.bf16.bin",
+          "sha256": "ea1bd3343c592917e2906fe8ec26a493944c6fccf1d79b79caf2974542b281d9",
+          "shape": [
+            256,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 8388608,
+          "element_count": 4194304,
+          "exists": true,
+          "expected_bytes": 8388608,
+          "logical_dtype": "torch.bfloat16",
+          "name": "self_attn.o_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer3/self_attn_o_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer3/self_attn_o_proj_weight.bf16.bin",
+          "sha256": "111953a727392706305855638a0dfa073329b4ebc46cc63c7e7a39eb93585cb0",
+          "shape": [
+            2048,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 67108864,
+          "element_count": 33554432,
+          "exists": true,
+          "expected_bytes": 67108864,
+          "logical_dtype": "torch.bfloat16",
+          "name": "mlp.gate_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer3/mlp_gate_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer3/mlp_gate_proj_weight.bf16.bin",
+          "sha256": "1c7114bb121facf4b8bd22526d83e2ce7e63d395b724e68fa310e63b9ec85365",
+          "shape": [
+            16384,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 67108864,
+          "element_count": 33554432,
+          "exists": true,
+          "expected_bytes": 67108864,
+          "logical_dtype": "torch.bfloat16",
+          "name": "mlp.up_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer3/mlp_up_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer3/mlp_up_proj_weight.bf16.bin",
+          "sha256": "1ac0171d8e7a02cfd8d8b07981ba29d520ab36f50058b58b1102696818a3f69e",
+          "shape": [
+            16384,
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 67108864,
+          "element_count": 33554432,
+          "exists": true,
+          "expected_bytes": 67108864,
+          "logical_dtype": "torch.bfloat16",
+          "name": "mlp.down_proj.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer3/mlp_down_proj_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer3/mlp_down_proj_weight.bf16.bin",
+          "sha256": "18b072ccfeb3dcde2315cc9a6a49cb35cdb3bc3fe2540db85cf11c73d73067a7",
+          "shape": [
+            2048,
+            16384
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.bfloat16",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 4096,
+          "element_count": 2048,
+          "exists": true,
+          "expected_bytes": 4096,
+          "logical_dtype": "torch.bfloat16",
+          "name": "input_layernorm.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer3/input_layernorm_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer3/input_layernorm_weight.bf16.bin",
+          "sha256": "23c5ccc3145bf72ba6b38894aa87a06a19cf8a82202684df502e4cecf51d9255",
+          "shape": [
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.float32",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        },
+        {
+          "bytes": 4096,
+          "element_count": 2048,
+          "exists": true,
+          "expected_bytes": 4096,
+          "logical_dtype": "torch.bfloat16",
+          "name": "post_attention_layernorm.weight",
+          "path": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/layer3/post_attention_layernorm_weight.bf16.bin",
+          "relative_path": "weights_bf16/layer3/post_attention_layernorm_weight.bf16.bin",
+          "sha256": "2d8742ddb81f6a85b3d4ee52d3149e3dbe06b61e023e48d15bdb99483a6c9aca",
+          "shape": [
+            2048
+          ],
+          "size_matches": true,
+          "source_dtype": "torch.float32",
+          "storage_dtype": "uint16 little-endian BF16 payload"
+        }
+      ]
+    }
+  ],
+  "slab": {
+    "end": 3,
+    "layers": 4,
+    "start": 0
+  },
+  "source_contract_manifest": "/home/amd/roofline/reports/pi05_g266_so101_action_prefix_lm_four_layer_slab_native_artifact_cache_contract_probe_20260708/four_layer_slab_native_artifact_cache_contract_manifest.json",
+  "totals": {
+    "bytes": 880836608,
+    "expected_bytes": 880836608,
+    "mib": 840.03125,
+    "tensor_count": 36
+  }
+}

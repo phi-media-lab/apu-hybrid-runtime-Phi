@@ -1,0 +1,15 @@
+include README.md
+include PUSH_READY.md
+include pyproject.toml
+recursive-include docs *.md *.sha256
+recursive-include native *.cpp *.md
+recursive-include scripts *.py
+recursive-include reports *.json *.md *.npz
+recursive-include external/lerobot_notes_so101_sim *.xml *.stl
+recursive-include external/hf_small/zkxuerb_pi05_so101_pick_cube_v1_expert_only *.json *.md *.safetensors
+exclude external/hf_small/zkxuerb_pi05_so101_pick_cube_v1_expert_only/model.safetensors
+exclude external/hf_small/zkxuerb_pi05_so101_pick_cube_v1_expert_only/vision_encoder_g47_runner.safetensors
+recursive-exclude build *
+recursive-exclude dist *
+recursive-exclude * __pycache__
+recursive-exclude * *.py[cod]
