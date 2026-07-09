@@ -29,7 +29,7 @@ from .so101_motor_mujoco_adapter import (  # noqa: E402
 from .so101_mujoco_env import AVAILABLE_CAMERAS, DEFAULT_SCENE, SO101MuJoCoEnv  # noqa: E402
 
 
-LEROBOT_SRC = Path("/home/amd/51-project/lerobot/src")
+LEROBOT_SRC = Path(os.environ.get("LEROBOT_SRC", "external/lerobot/src"))
 DEFAULT_REPO = "zkxuerb/pi05_so101_pick_cube_v1_expert_only"
 DEFAULT_LOCAL_DIR = Path("external/hf_small/zkxuerb_pi05_so101_pick_cube_v1_expert_only")
 DEFAULT_G94_JSON = Path("reports/pi05_g94_zkxuerb_pi05_so101_pick_cube_contract_probe_20260705.json")

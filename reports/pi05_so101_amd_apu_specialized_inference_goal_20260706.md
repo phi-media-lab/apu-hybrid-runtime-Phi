@@ -1480,7 +1480,7 @@ Required environment shape for route/DD runs:
 ```bash
 source scripts/activate_rocm721_gfx1150_openpi.sh
 export XILINX_XRT=/opt/xilinx/xrt
-export LD_LIBRARY_PATH=/opt/xilinx/xrt/lib:/home/amd/ryzen_ai-1.7.1/venv-official/deployment/lib:${LD_LIBRARY_PATH:-}
+export LD_LIBRARY_PATH=/opt/xilinx/xrt/lib:<ryzenai-venv>/deployment/lib:${LD_LIBRARY_PATH:-}
 ```
 
 Claim boundary:
@@ -1690,7 +1690,7 @@ G195 run command:
 ```bash
 source scripts/activate_rocm721_gfx1150_openpi.sh
 export XILINX_XRT=/opt/xilinx/xrt
-export LD_LIBRARY_PATH=/opt/xilinx/xrt/lib:/home/amd/ryzen_ai-1.7.1/venv-official/deployment/lib:${LD_LIBRARY_PATH:-}
+export LD_LIBRARY_PATH=/opt/xilinx/xrt/lib:<ryzenai-venv>/deployment/lib:${LD_LIBRARY_PATH:-}
 python scripts/so101_pi05_warm_multichunk_action_loop.py \
   --measurement-mode deploy \
   --action-cache-keyword-mode legacy \
@@ -2086,7 +2086,7 @@ Lane A status after G203 explicit-XRT-context and external-buffer probes:
   `xrt::device(0) -> xrt::xclbin(bytes) -> device.register_xclbin(...) ->
   xrt::hw_context(device, uuid) -> FusionRuntime(hw_context, ...)`.
 - Primary xclbin tested:
-  `/home/amd/ryzen_ai-1.7.1/venv-official/lib/python3.12/site-packages/flexml/flexml_extras/data/ryzen-ai/stx/llm-2x4x4.xclbin`.
+  `<ryzenai-venv>/lib/python3.12/site-packages/flexml/flexml_extras/data/ryzen-ai/stx/llm-2x4x4.xclbin`.
 - G203 confirms the G202 blocker was real and can be moved forward:
   the failure no longer occurs at `lazy_xrt_hw_context: context not initialized` when the explicit
   `xrt::hw_context` constructor is used.
@@ -6979,14 +6979,14 @@ blocker rather than a model/runtime-logic blocker:
 - After adding ROCm library re-exec coverage, the NPU custom op then failed to load
   `libryzen_mm.so.1` / `libdyn_dispatch_core.so`.
 - Those libraries were present under
-  `/home/amd/ryzen_ai-1.7.1/venv-official/deployment/lib`; the packaged deploy CLI simply did not
+  `<ryzenai-venv>/deployment/lib`; the packaged deploy CLI simply did not
   reconstruct the full runtime `LD_LIBRARY_PATH` needed by ROCm + XRT + RyzenAI deployment libs.
 
 The packaged deploy CLI now has explicit runtime environment handling for:
 
 - ROCm: `/opt/rocm-7.2.1/lib`, `/opt/rocm-7.2.1/lib64`
 - XRT: `/opt/xilinx/xrt/lib`
-- RyzenAI deployment: `/home/amd/ryzen_ai-1.7.1/venv-official/deployment/lib`
+- RyzenAI deployment: `<ryzenai-venv>/deployment/lib`
 - RyzenAI/ONNXRuntime Python package library paths when present
 
 The CLI re-execs itself once with those paths before running non-dry-run inference. This keeps the

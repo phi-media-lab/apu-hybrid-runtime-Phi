@@ -8,8 +8,8 @@
 
 namespace {
 
-constexpr const char* kRunnerLibPath = "/home/amd/roofline/build/g346_four_layer_slab_runtime_callable_full_slab_no_profile_backend/libso101_pi05_g346_four_layer_slab_runtime_callable_full_slab_no_profile_backend.so";
-constexpr const char* kWeightManifestPath = "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/four_layer_slab_native_weight_export_manifest.json";
+constexpr const char* kRunnerLibPath = "build/g346_four_layer_slab_runtime_callable_full_slab_no_profile_backend/libso101_pi05_g346_four_layer_slab_runtime_callable_full_slab_no_profile_backend.so";
+constexpr const char* kWeightManifestPath = "reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/four_layer_slab_native_weight_export_manifest.json";
 
 struct G346RunArgs {
   const void* hidden_in_bf16;

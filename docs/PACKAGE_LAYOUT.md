@@ -11,6 +11,13 @@
 `scripts/` contains only the 18 compatibility shims retained for historical command
 reproducibility. The packaged runtime does not import historical probe scripts as source of truth.
 
+`docs/` contains the human-readable documentation surface:
+
+- `docs/README.md` is the entrypoint.
+- `docs/DOCS_ORGANIZATION_PLAN.md` describes how detailed analysis should be curated before push.
+- `docs/analysis/`, `docs/design/`, `docs/benchmarks/`, `docs/operations/`, and `docs/evidence/`
+  split narrative analysis from generated evidence.
+
 `reports/` is intentionally pruned to the minimal evidence and required runtime artifacts for this
 package migration:
 

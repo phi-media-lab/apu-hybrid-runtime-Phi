@@ -28,7 +28,7 @@ from .so101_pi05_exact_siglip_reference_export import compare_arrays, export_ima
 DEFAULT_JSON_OUT = pathlib.Path("reports/pi05_g113_so101_live_hybrid_rollout_smoke_20260705.json")
 DEFAULT_MD_OUT = pathlib.Path("reports/pi05_g113_so101_live_hybrid_rollout_smoke_20260705.md")
 DEFAULT_HYBRID_WORKDIR = pathlib.Path("reports/pi05_g113_so101_live_hybrid_rollout_smoke_20260705")
-DEFAULT_RUNNER_PYTHON = pathlib.Path("/home/amd/ryzen_ai-1.7.1/venv-official/bin/python")
+DEFAULT_RUNNER_PYTHON = pathlib.Path(os.environ.get("PI05_AMD_RUNTIME_RUNNER_PYTHON", "python3"))
 DEFAULT_RUNNER_CHECKPOINT = pathlib.Path(
     "external/hf_small/zkxuerb_pi05_so101_pick_cube_v1_expert_only/vision_encoder_g47_runner.safetensors"
 )
@@ -144,10 +144,12 @@ def runner_env(args: argparse.Namespace) -> dict[str, str]:
     )
     parts = [
         "/opt/xilinx/xrt/lib",
-        "/home/amd/ryzen_ai-1.7.1/venv-official/deployment/lib",
         "/opt/rocm-7.2.1/lib",
         "/opt/rocm-7.2.1/lib64",
     ]
+    deployment_lib = env.get("PI05_AMD_RUNTIME_RYZENAI_DEPLOYMENT_LIB")
+    if deployment_lib:
+        parts.insert(1, deployment_lib)
     if env.get("LD_LIBRARY_PATH"):
         parts.append(env["LD_LIBRARY_PATH"])
     env["LD_LIBRARY_PATH"] = ":".join(parts)

@@ -6,7 +6,7 @@
   ],
   "offload_arch": "gfx1150",
   "overall_pass": true,
-  "repo_root": "/home/amd/roofline/dist/pi05-amd-runtime-standalone",
+  "repo_root": "<repo>",
   "results": {
     "action_slab": {
       "build_pass": true,
@@ -16,32 +16,32 @@
         "-shared",
         "-fPIC",
         "--offload-arch=gfx1150",
-        "/home/amd/roofline/dist/pi05-amd-runtime-standalone/native/action_slab/g346_full_slab_backend.cpp",
+        "<repo>/native/action_slab/g346_full_slab_backend.cpp",
         "-L/opt/rocm-7.2.1/lib",
         "-lhipblas",
         "-o",
-        "/home/amd/roofline/dist/pi05-amd-runtime-standalone/build/runtime_artifact_smoke/action_slab/libg346_full_slab_backend_smoke.so"
+        "<repo>/build/runtime_artifact_smoke/action_slab/libg346_full_slab_backend_smoke.so"
       ],
       "component": "action_slab_backend",
-      "cwd": "/home/amd/roofline/dist/pi05-amd-runtime-standalone",
+      "cwd": "<repo>",
       "elapsed_s": 1.1962412960128859,
-      "output": "/home/amd/roofline/dist/pi05-amd-runtime-standalone/build/runtime_artifact_smoke/action_slab/libg346_full_slab_backend_smoke.so",
+      "output": "<repo>/build/runtime_artifact_smoke/action_slab/libg346_full_slab_backend_smoke.so",
       "output_bytes": 108592,
       "output_exists": true,
       "returncode": 0,
-      "source": "/home/amd/roofline/dist/pi05-amd-runtime-standalone/native/action_slab/g346_full_slab_backend.cpp",
+      "source": "<repo>/native/action_slab/g346_full_slab_backend.cpp",
       "stderr_tail": [],
       "stdout_tail": []
     },
     "dispatcher": {
-      "build_dir": "/home/amd/roofline/dist/pi05-amd-runtime-standalone/build/runtime_artifact_smoke/dispatcher",
+      "build_dir": "<repo>/build/runtime_artifact_smoke/dispatcher",
       "build_pass": true,
       "component": "action_slab_dispatcher",
       "elapsed_s": 4.066583767009433,
       "error": null,
       "extension_name": "so101_pi05_runtime_builder_dispatcher_smoke_ext",
-      "loaded": "/home/amd/roofline/dist/pi05-amd-runtime-standalone/build/runtime_artifact_smoke/dispatcher/so101_pi05_runtime_builder_dispatcher_smoke_ext.so",
-      "source": "/home/amd/roofline/dist/pi05-amd-runtime-standalone/build/runtime_artifact_smoke/dispatcher/action_slab_dispatcher.cpp",
+      "loaded": "<repo>/build/runtime_artifact_smoke/dispatcher/so101_pi05_runtime_builder_dispatcher_smoke_ext.so",
+      "source": "<repo>/build/runtime_artifact_smoke/dispatcher/action_slab_dispatcher.cpp",
       "source_summary": {
         "bytes": 8636,
         "contains_cuda_impl": true,
@@ -49,10 +49,10 @@
         "contains_meta_impl": true,
         "contains_torch_library": true,
         "exists": true,
-        "path": "/home/amd/roofline/dist/pi05-amd-runtime-standalone/build/runtime_artifact_smoke/dispatcher/action_slab_dispatcher.cpp",
-        "runner_lib": "/home/amd/roofline/dist/pi05-amd-runtime-standalone/build/runtime_artifact_smoke/action_slab/libg346_full_slab_backend_smoke.so",
-        "template": "/home/amd/roofline/dist/pi05-amd-runtime-standalone/native/torch_ops/action_slab_dispatcher.cpp",
-        "weight_manifest": "/home/amd/roofline/dist/pi05-amd-runtime-standalone/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/four_layer_slab_native_weight_export_manifest.json"
+        "path": "<repo>/build/runtime_artifact_smoke/dispatcher/action_slab_dispatcher.cpp",
+        "runner_lib": "<repo>/build/runtime_artifact_smoke/action_slab/libg346_full_slab_backend_smoke.so",
+        "template": "<repo>/native/torch_ops/action_slab_dispatcher.cpp",
+        "weight_manifest": "<repo>/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/four_layer_slab_native_weight_export_manifest.json"
       }
     },
     "siglip": {
@@ -63,20 +63,20 @@
         "-shared",
         "-fPIC",
         "--offload-arch=gfx1150",
-        "/home/amd/roofline/dist/pi05-amd-runtime-standalone/native/siglip/amd_gpu_siglip_kernels_lib.cpp",
+        "<repo>/native/siglip/amd_gpu_siglip_kernels_lib.cpp",
         "-L/opt/rocm-7.2.1/lib",
         "-lhipblas",
         "-o",
-        "/home/amd/roofline/dist/pi05-amd-runtime-standalone/build/runtime_artifact_smoke/siglip/libamd_siglip_kernels_smoke.so"
+        "<repo>/build/runtime_artifact_smoke/siglip/libamd_siglip_kernels_smoke.so"
       ],
       "component": "siglip_gpu_kernels",
-      "cwd": "/home/amd/roofline/dist/pi05-amd-runtime-standalone",
+      "cwd": "<repo>",
       "elapsed_s": 1.0376369369914755,
-      "output": "/home/amd/roofline/dist/pi05-amd-runtime-standalone/build/runtime_artifact_smoke/siglip/libamd_siglip_kernels_smoke.so",
+      "output": "<repo>/build/runtime_artifact_smoke/siglip/libamd_siglip_kernels_smoke.so",
       "output_bytes": 134672,
       "output_exists": true,
       "returncode": 0,
-      "source": "/home/amd/roofline/dist/pi05-amd-runtime-standalone/native/siglip/amd_gpu_siglip_kernels_lib.cpp",
+      "source": "<repo>/native/siglip/amd_gpu_siglip_kernels_lib.cpp",
       "stderr_tail": [],
       "stdout_tail": []
     }

@@ -103,6 +103,9 @@ class ArtifactManifest:
             / "build/g389_dispatcher_native_op_prefix_compile_deploy_integration_preflight/so101_pi05_g389_dispatcher_full_slab_reuse_g384_ext.so",
             "action_slab_weight_manifest": root
             / "reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/four_layer_slab_native_weight_export_manifest.json",
+            "action_slab_weight_cache_dir": root
+            / "reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16",
+            "model_weight": root / "external/hf_small/zkxuerb_pi05_so101_pick_cube_v1_expert_only/model.safetensors",
             "runner_checkpoint": root
             / "external/hf_small/zkxuerb_pi05_so101_pick_cube_v1_expert_only/vision_encoder_g47_runner.safetensors",
             "post_layernorm_weights": root / "reports/pi05_g111_so101_siglip_post_layernorm_weights_20260705.npz",

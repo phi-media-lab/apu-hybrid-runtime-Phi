@@ -157,38 +157,38 @@
   "py_compile": {
     "error": null,
     "ok": true,
-    "path": "/home/amd/roofline/scripts/so101_pi05_warm_multichunk_action_loop.py"
+    "path": "<workspace>/scripts/so101_pi05_warm_multichunk_action_loop.py"
   },
   "source_reports": {
     "action_goal_doc": {
       "bytes": 333995,
       "exists": true,
-      "path": "/home/amd/roofline/reports/pi05_action_expert_optimization_goal_20260706.md"
+      "path": "<workspace>/reports/pi05_action_expert_optimization_goal_20260706.md"
     },
     "g175": {
       "bytes": 8688,
       "exists": true,
-      "path": "/home/amd/roofline/reports/pi05_g175_so101_npu_leverage_goal_complete_energy_scoped_20260706.json"
+      "path": "<workspace>/reports/pi05_g175_so101_npu_leverage_goal_complete_energy_scoped_20260706.json"
     },
     "g401": {
       "bytes": 7210,
       "exists": true,
-      "path": "/home/amd/roofline/reports/pi05_g401_so101_action_prefix_lm_four_layer_slab_dispatcher_native_op_prefix_compile_deploy_default_profile_variance_aware_finalization_decision_20260709.json"
+      "path": "<workspace>/reports/pi05_g401_so101_action_prefix_lm_four_layer_slab_dispatcher_native_op_prefix_compile_deploy_default_profile_variance_aware_finalization_decision_20260709.json"
     },
     "g402": {
       "bytes": 21578,
       "exists": true,
-      "path": "/home/amd/roofline/reports/pi05_g402_so101_amd_apu_specialized_inference_runtime_success_criteria_audit_20260709.json"
+      "path": "<workspace>/reports/pi05_g402_so101_amd_apu_specialized_inference_runtime_success_criteria_audit_20260709.json"
     },
     "goal_doc": {
       "bytes": 484878,
       "exists": true,
-      "path": "/home/amd/roofline/reports/pi05_so101_amd_apu_specialized_inference_goal_20260706.md"
+      "path": "<workspace>/reports/pi05_so101_amd_apu_specialized_inference_goal_20260706.md"
     },
     "warm_loop": {
       "bytes": 126851,
       "exists": true,
-      "path": "/home/amd/roofline/scripts/so101_pi05_warm_multichunk_action_loop.py"
+      "path": "<workspace>/scripts/so101_pi05_warm_multichunk_action_loop.py"
     }
   }
 }

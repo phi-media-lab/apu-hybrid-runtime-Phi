@@ -1,6 +1,7 @@
-# Push-Ready Checklist
+# Public Push-Ready Checklist
 
-This directory is prepared as a source-first standalone runtime repository.
+This directory is prepared as a source-first standalone runtime repository for a public,
+long-term-maintained GitHub repo.
 
 ## Included
 
@@ -20,6 +21,7 @@ This directory is prepared as a source-first standalone runtime repository.
 - large HF safetensors:
   - `model.safetensors`
   - `vision_encoder_g47_runner.safetensors`
+- generated prefix-LM slab BF16 cache under `reports/pi05_g267.../weights_bf16/`
 - the historical 31GB `reports/` tree
 - historical probe scripts outside the 18 compatibility shims
 
@@ -30,6 +32,7 @@ git init
 git add .
 git status --short
 rg -n 'hf_[A-Za-z0-9]+' .
+rg -n '/(home|Users)/' . --glob '!build/**' --glob '!**/__pycache__/**' --glob '!.git/**'
 python -m compileall -q src
 pi05-amd-runtime-audit --json-out reports/pi05_amd_runtime_scripts_boundary_audit_20260709.json
 ```
@@ -37,8 +40,11 @@ pi05-amd-runtime-audit --json-out reports/pi05_amd_runtime_scripts_boundary_audi
 Expected source-tree status:
 
 - no Hugging Face tokens in files
+- no machine-local absolute paths in committed source/docs/reports
 - migration audit passes
 - no required `scripts/` artifact
+- no file above GitHub's hard 100 MiB limit
+- raw reports are path-sanitized before publication
 
-Full deploy/completion audit additionally requires restoring the external model weights and building
-native outputs locally.
+Full deploy/completion audit additionally requires restoring the external model weights, restoring
+or regenerating the prefix-LM slab BF16 cache, and building native outputs locally.

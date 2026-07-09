@@ -20,6 +20,8 @@ dist/
 # Multi-GB runtime weights are external assets.
 external/hf_small/zkxuerb_pi05_so101_pick_cube_v1_expert_only/model.safetensors
 external/hf_small/zkxuerb_pi05_so101_pick_cube_v1_expert_only/vision_encoder_g47_runner.safetensors
+reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/weights_bf16/
+*.bf16.bin
 
 # Local profiler/runtime noise.
 .rocprofv3/

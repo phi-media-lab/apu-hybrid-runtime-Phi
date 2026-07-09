@@ -368,17 +368,17 @@
     "scanned_file_count": 30
   },
   "paths": {
-    "boundary_audit_md": "/home/amd/roofline/reports/pi05_amd_runtime_scripts_boundary_audit_20260709.md",
-    "build_smoke_json": "/home/amd/roofline/reports/pi05_amd_runtime_build_smoke_latest.json",
-    "deploy_smoke_json": "/home/amd/roofline/reports/pi05_amd_runtime_package_deploy_smoke_20260709.json",
-    "g403_completion_json": "/home/amd/roofline/reports/pi05_g403_so101_amd_apu_specialized_inference_goal_completion_decision_20260709.json",
-    "goal_doc": "/home/amd/roofline/reports/pi05_so101_amd_apu_specialized_inference_goal_20260706.md",
-    "steady_12x4_json": "/home/amd/roofline/reports/pi05_amd_runtime_package_deploy_steady_12x4_routewarm1_20260709.json",
-    "steady_12x4_summary_json": "/home/amd/roofline/reports/pi05_amd_runtime_package_deploy_steady_12x4_routewarm1_summary_20260709.json",
-    "steady_30x10_json": "/home/amd/roofline/reports/pi05_amd_runtime_package_deploy_steady_30x10_routewarm1_20260709.json",
-    "steady_30x10_summary_json": "/home/amd/roofline/reports/pi05_amd_runtime_package_deploy_steady_30x10_routewarm1_summary_20260709.json"
+    "boundary_audit_md": "<workspace>/reports/pi05_amd_runtime_scripts_boundary_audit_20260709.md",
+    "build_smoke_json": "<workspace>/reports/pi05_amd_runtime_build_smoke_latest.json",
+    "deploy_smoke_json": "<workspace>/reports/pi05_amd_runtime_package_deploy_smoke_20260709.json",
+    "g403_completion_json": "<workspace>/reports/pi05_g403_so101_amd_apu_specialized_inference_goal_completion_decision_20260709.json",
+    "goal_doc": "<workspace>/reports/pi05_so101_amd_apu_specialized_inference_goal_20260706.md",
+    "steady_12x4_json": "<workspace>/reports/pi05_amd_runtime_package_deploy_steady_12x4_routewarm1_20260709.json",
+    "steady_12x4_summary_json": "<workspace>/reports/pi05_amd_runtime_package_deploy_steady_12x4_routewarm1_summary_20260709.json",
+    "steady_30x10_json": "<workspace>/reports/pi05_amd_runtime_package_deploy_steady_30x10_routewarm1_20260709.json",
+    "steady_30x10_summary_json": "<workspace>/reports/pi05_amd_runtime_package_deploy_steady_30x10_routewarm1_summary_20260709.json"
   },
-  "repo_root": "/home/amd/roofline",
+  "repo_root": "<workspace>",
   "throughput": {
     "steady_12x4": {
       "action_mean_s": 0.8582909222313901,

@@ -242,14 +242,14 @@
       "composition_order": "install_dispatcher_slab_wrapper_then_compile_language_model_forward",
       "deployment_default_change_allowed_now": false,
       "dispatcher_build": {
-        "build_dir": "/home/amd/roofline/build/g389_dispatcher_native_op_prefix_compile_deploy_integration_preflight",
+        "build_dir": "<workspace>/build/g389_dispatcher_native_op_prefix_compile_deploy_integration_preflight",
         "build_pass": true,
         "component": "action_slab_dispatcher",
         "elapsed_s": 3.9562211370212026,
         "error": null,
         "extension_name": "so101_pi05_g389_dispatcher_full_slab_reuse_g384_ext",
-        "loaded": "/home/amd/roofline/build/g389_dispatcher_native_op_prefix_compile_deploy_integration_preflight/so101_pi05_g389_dispatcher_full_slab_reuse_g384_ext.so",
-        "source": "/home/amd/roofline/native/torch_ops/action_slab_dispatcher.cpp",
+        "loaded": "<workspace>/build/g389_dispatcher_native_op_prefix_compile_deploy_integration_preflight/so101_pi05_g389_dispatcher_full_slab_reuse_g384_ext.so",
+        "source": "<workspace>/native/torch_ops/action_slab_dispatcher.cpp",
         "source_summary": {
           "bytes": 8651,
           "contains_cuda_impl": true,
@@ -257,10 +257,10 @@
           "contains_meta_impl": true,
           "contains_torch_library": true,
           "exists": true,
-          "path": "/home/amd/roofline/native/torch_ops/action_slab_dispatcher.cpp",
-          "runner_lib": "/home/amd/roofline/build/g346_four_layer_slab_runtime_callable_full_slab_no_profile_backend/libso101_pi05_g346_four_layer_slab_runtime_callable_full_slab_no_profile_backend.so",
-          "template": "/home/amd/roofline/native/torch_ops/action_slab_dispatcher.cpp",
-          "weight_manifest": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/four_layer_slab_native_weight_export_manifest.json"
+          "path": "<workspace>/native/torch_ops/action_slab_dispatcher.cpp",
+          "runner_lib": "<workspace>/build/g346_four_layer_slab_runtime_callable_full_slab_no_profile_backend/libso101_pi05_g346_four_layer_slab_runtime_callable_full_slab_no_profile_backend.so",
+          "template": "<workspace>/native/torch_ops/action_slab_dispatcher.cpp",
+          "weight_manifest": "<workspace>/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/four_layer_slab_native_weight_export_manifest.json"
         }
       },
       "dispatcher_component": "four_layer_slab_dispatcher_native_op_guarded",
@@ -272,10 +272,10 @@
         "contains_meta_impl": true,
         "contains_torch_library": true,
         "exists": true,
-        "path": "/home/amd/roofline/native/torch_ops/action_slab_dispatcher.cpp",
-        "runner_lib": "/home/amd/roofline/build/g346_four_layer_slab_runtime_callable_full_slab_no_profile_backend/libso101_pi05_g346_four_layer_slab_runtime_callable_full_slab_no_profile_backend.so",
-        "template": "/home/amd/roofline/native/torch_ops/action_slab_dispatcher.cpp",
-        "weight_manifest": "/home/amd/roofline/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/four_layer_slab_native_weight_export_manifest.json"
+        "path": "<workspace>/native/torch_ops/action_slab_dispatcher.cpp",
+        "runner_lib": "<workspace>/build/g346_four_layer_slab_runtime_callable_full_slab_no_profile_backend/libso101_pi05_g346_four_layer_slab_runtime_callable_full_slab_no_profile_backend.so",
+        "template": "<workspace>/native/torch_ops/action_slab_dispatcher.cpp",
+        "weight_manifest": "<workspace>/reports/pi05_g267_so101_action_prefix_lm_four_layer_slab_native_weight_export_and_skeleton_probe_20260708/four_layer_slab_native_weight_export_manifest.json"
       },
       "dispatcher_wrapper": {
         "capture": {
@@ -97303,12 +97303,12 @@
     "seed": 125,
     "settle_steps": 500,
     "siglip_fc2_backend": "none",
-    "siglip_fc2_backend_bridge_so": "/home/amd/roofline/build/g214_l16_fc2_bridge_lib/libso101_pi05_g214_l16_fc2_bridge.so",
-    "siglip_fc2_backend_dd_base_dir": "/home/amd/ryzen_ai-1.7.1/venv-official/lib/python3.12/site-packages/ryzenai_dynamic_dispatch",
+    "siglip_fc2_backend_bridge_so": "<workspace>/build/g214_l16_fc2_bridge_lib/libso101_pi05_g214_l16_fc2_bridge.so",
+    "siglip_fc2_backend_dd_base_dir": "<ryzenai-venv>/lib/python3.12/site-packages/ryzenai_dynamic_dispatch",
     "siglip_fc2_backend_kernel_prefix": "DPU",
     "siglip_fc2_backend_prewarm_iters": 0,
     "siglip_fc2_backend_prewarm_route_npz": "reports/pi05_g211_so101_l16_fc2_route_probe_20260707.npz",
-    "siglip_fc2_backend_xclbin": "/home/amd/ryzen_ai-1.7.1/venv-official/lib/python3.12/site-packages/flexml/flexml_extras/data/ryzen-ai/stx/llm-2x4x4.xclbin",
+    "siglip_fc2_backend_xclbin": "<ryzenai-venv>/lib/python3.12/site-packages/flexml/flexml_extras/data/ryzen-ai/stx/llm-2x4x4.xclbin",
     "siglip_fc2_backend_xrt_schedule_mode": 0,
     "sim_steps_per_control": 17,
     "task": "pick up the cube",
@@ -97320,7 +97320,7 @@
     "gpu_basic_matmul_ok": true,
     "mujoco_gl": "egl",
     "mujoco_version": "3.7.0",
-    "python": "/home/amd/roofline/.venv-rocm721-gfx1150/bin/python",
+    "python": "<rocm-venv>/bin/python",
     "python_version": "3.12.3",
     "torch_cuda_is_available": true,
     "torch_device_0": "AMD Radeon Graphics",

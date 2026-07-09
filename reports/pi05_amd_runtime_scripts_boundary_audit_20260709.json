@@ -23,7 +23,7 @@
     "violation_count": 0,
     "violations": []
   },
-  "repo_root": "/home/amd/roofline/dist/pi05-amd-runtime-standalone",
+  "repo_root": "<repo>",
   "scripts": {
     "historical_probe_script_count": 0,
     "legacy_shim_count": 18,

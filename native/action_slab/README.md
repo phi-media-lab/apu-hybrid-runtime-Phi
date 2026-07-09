@@ -1,6 +1,10 @@
-# Action Slab Backend
+# Prefix-LM Slab Backend
 
-`g346_full_slab_backend.cpp` is the accepted no-profile HIP/hipBLAS backend for the first four action-expert language-model layers.
+This directory keeps the historical path name `action_slab/`, but the current backend is more
+precisely a prefix-LM slab backend.
+
+`g346_full_slab_backend.cpp` is the accepted no-profile HIP/hipBLAS backend for
+`paligemma.model.language_model.layers[0:4]`. It is not the complete Gemma denoise action expert.
 
 The deploy runtime loads the built library from:
 

@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import ctypes
+import os
 import pathlib
 import time
 from typing import Any
@@ -16,11 +17,16 @@ from .siglip_block import H, S, as_f32
 REPO = pathlib.Path(__file__).resolve().parents[2]
 DEFAULT_BRIDGE_SO = REPO / "build/g214_l16_fc2_bridge_lib/libso101_pi05_g214_l16_fc2_bridge.so"
 DEFAULT_XCLBIN = pathlib.Path(
-    "/home/amd/ryzen_ai-1.7.1/venv-official/lib/python3.12/site-packages/"
-    "flexml/flexml_extras/data/ryzen-ai/stx/llm-2x4x4.xclbin"
+    os.environ.get(
+        "PI05_AMD_RUNTIME_XCLBIN",
+        str(REPO / "external/ryzen_ai/flexml/flexml_extras/data/ryzen-ai/stx/llm-2x4x4.xclbin"),
+    )
 )
 DEFAULT_DD_BASE_DIR = pathlib.Path(
-    "/home/amd/ryzen_ai-1.7.1/venv-official/lib/python3.12/site-packages/ryzenai_dynamic_dispatch"
+    os.environ.get(
+        "PI05_AMD_RUNTIME_DD_BASE_DIR",
+        str(REPO / "external/ryzen_ai/ryzenai_dynamic_dispatch"),
+    )
 )
 SCHEDULE_MODE_DESCRIPTIONS = {
     0: "tile_major_execute_wait_true_baseline",

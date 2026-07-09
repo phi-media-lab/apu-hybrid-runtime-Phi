@@ -7,11 +7,12 @@ This repository contains the accepted packaged runtime surface:
 - Python package and CLIs under `src/pi05_amd_runtime/`
 - AMD native C++/HIP sources under `native/`
 - optional legacy compatibility shims under `scripts/`
+- curated design and analysis documentation under `docs/`
 - minimal runtime evidence, manifests, and benchmark reports under `reports/`
 - SO101 MuJoCo scene assets under `external/lerobot_notes_so101_sim/`
 
 The runtime is not a pure-Python implementation. The package shell drives C++/HIP native backends
-for SigLIP GPU kernels, the action slab backend, and the PyTorch dispatcher native op.
+for SigLIP GPU kernels, the prefix-LM slab backend, and the PyTorch dispatcher native op.
 
 ## What Is Excluded
 
@@ -72,6 +73,14 @@ The source environment's latest completion audit records:
 - `thread_goal_can_be_marked_complete=true`
 - `remaining_required_work=[]`
 - current 30x10 route-warmup throughput: `0.659719047` model requests/s and `1.979157140` actions/s
+
+## Documentation
+
+Start with `docs/README.md`. The detailed push-ready documentation plan is in
+`docs/DOCS_ORGANIZATION_PLAN.md`.
+
+Narrative analysis belongs under `docs/`; generated benchmark/audit evidence belongs under
+`reports/`.
 
 ## Entry Points
 
